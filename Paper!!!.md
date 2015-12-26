@@ -1,0 +1,42 @@
+Semantic Segmentation:
+
+* [Instance-Level Segmentation with Deep Densely Connected MRFs](http://arxiv.org/pdf/1512.06735v1.pdf)
+
+* [Conditional Random Fields as Recurrent Neural Networks](http://www.robots.ox.ac.uk/~szheng/papers/CRFasRNN.pdf)
+
+* [Fully Convolutional Networks for Semantic Segmentation](http://www.cs.berkeley.edu/~jonlong/long_shelhamer_fcn.pdf)
+
+* [Bayesian SegNet: Model Uncertainty in Deep Convolutional Encoder-Decoder Architectures for Scene Understanding](http://arxiv.org/pdf/1511.02680v1.pdf)
+
+Detection:
+
+* [Putting Objects in Perspective](http://dhoiem.cs.illinois.edu/publications/hoiem_cvpr06.pdf)(CVPR2006)
+
+* [3D Object Proposals for Accurate Object Class Detection](http://www.cv-foundation.org/openaccess/content_cvpr_workshops_2015/W07/papers/Pepik_3D_Object_Class_2015_CVPR_paper.pdf)(CVPR2015)
+
+* [Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks](http://arxiv.org/pdf/1506.01497v2.pdf)
+
+* [Fast R-CNN](http://arxiv.org/pdf/1504.08083v2.pdf)
+
+
+Tracking:
+
+* [Learning to Track: Online Multi-Object Tracking by Decision Making](http://arxiv.org/pdf/1511.02680v1.pdf)
+
+* [Hierarchical Convolutional Features for Visual Tracking](http://www.irccyn.ec-nantes.fr/~mouchere/pdf/Awal_DRR2010.pdf)
+
+Scene:
+
+* [Probabilistic Models for 3D Urban Scene Understanding](http://www.cvlibs.net/projects/intersection/)
+
+3D Localization:
+
+* [Joint SFM and Detection Cues for Monocular 3D Localization in Road Scenes](http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Song_Joint_SFM_and_2015_CVPR_paper.pdf)
+
+Recurrent Neural Networks:
+
+* [Recurrent Neural Networks for Driver Activity Anticipation via Sensory-Fusion Architecture](http://arxiv.org/pdf/1509.05016v1.pdf)
+
+Self-driving：
+
+* [Car that Knows Before You Do: Anticipating Maneuvers via Learning Temporal Driving Models](http://brain4cars.com/pdfs/iccv2015.pdf)
