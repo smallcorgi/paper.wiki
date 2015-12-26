@@ -37,6 +37,8 @@ Recurrent Neural Networks:
 
 * [Recurrent Neural Networks for Driver Activity Anticipation via Sensory-Fusion Architecture](http://arxiv.org/pdf/1509.05016v1.pdf)
 
+* [Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](http://nlp.stanford.edu/~socherr/EMNLP2013_RNTN.pdf)(NLP)
+
 Self-driving：
 
 * [Car that Knows Before You Do: Anticipating Maneuvers via Learning Temporal Driving Models](http://brain4cars.com/pdfs/iccv2015.pdf)(ICCV2015)
