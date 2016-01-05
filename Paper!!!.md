@@ -1,5 +1,6 @@
 code+paper:
-[Gitxiv](http://gitxiv.com/)
+
+* [Gitxiv](http://gitxiv.com/)
 
 
 Semantic Segmentation:
