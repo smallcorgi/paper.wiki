@@ -1,3 +1,7 @@
+code+paper:
+[Gitxiv](http://gitxiv.com/)
+
+
 Semantic Segmentation:
 
 * [Instance-Level Segmentation with Deep Densely Connected MRFs](http://arxiv.org/pdf/1512.06735v1.pdf)
@@ -42,3 +46,5 @@ Recurrent Neural Networks:
 Self-driving：
 
 * [Car that Knows Before You Do: Anticipating Maneuvers via Learning Temporal Driving Models](http://brain4cars.com/pdfs/iccv2015.pdf)(ICCV2015)
+
+* [Learning image representations tied to ego-motion](http://www.cs.utexas.edu/~grauman/papers/jayaraman-iccv2015.pdf)
