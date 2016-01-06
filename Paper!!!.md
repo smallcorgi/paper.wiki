@@ -30,6 +30,8 @@ Tracking:
 
 * [Hierarchical Convolutional Features for Visual Tracking](http://www.cv-foundation.org/openaccess/content_iccv_2015/papers/Ma_Hierarchical_Convolutional_Features_ICCV_2015_paper.pdf)
 
+* [Tracking-Learning-Detection](http://kahlan.eps.surrey.ac.uk/featurespace/tld/Publications/2011_tpami)
+
 Scene:
 
 * [Probabilistic Models for 3D Urban Scene Understanding](http://www.cvlibs.net/projects/intersection/)
