@@ -28,7 +28,7 @@ Tracking:
 
 * [Learning to Track: Online Multi-Object Tracking by Decision Making](http://arxiv.org/pdf/1511.02680v1.pdf)
 
-* [Hierarchical Convolutional Features for Visual Tracking](http://www.irccyn.ec-nantes.fr/~mouchere/pdf/Awal_DRR2010.pdf)
+* [Hierarchical Convolutional Features for Visual Tracking](http://www.cv-foundation.org/openaccess/content_iccv_2015/papers/Ma_Hierarchical_Convolutional_Features_ICCV_2015_paper.pdf)
 
 Scene:
 
