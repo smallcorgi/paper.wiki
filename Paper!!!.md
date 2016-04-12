@@ -25,6 +25,8 @@ Detection:
 
 * [A MultiPath Network for Object Detection(FAIR)](http://arxiv.org/pdf/1604.02135v1.pdf)(MSCOCO 2015 2nd)
 
+* [LocNet: Improving Localization Accuracy for Object Detection](http://arxiv.org/pdf/1511.07763v2.pdf)(CVPR 2016 oral)
+
 Tracking:
 
 * [Learning to Track: Online Multi-Object Tracking by Decision Making](http://arxiv.org/pdf/1511.02680v1.pdf)
