@@ -14,6 +14,8 @@ Semantic Segmentation:
 
 * [Bayesian SegNet: Model Uncertainty in Deep Convolutional Encoder-Decoder Architectures for Scene Understanding](http://arxiv.org/pdf/1511.02680v1.pdf)
 
+* [PARSENET: LOOKING WIDER TO SEE BETTER](http://arxiv.org/pdf/1506.04579v2.pdf)(ICLR 2016)
+
 Detection:
 
 * [Putting Objects in Perspective](http://dhoiem.cs.illinois.edu/publications/hoiem_cvpr06.pdf)(CVPR2006)
