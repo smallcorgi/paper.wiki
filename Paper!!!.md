@@ -56,6 +56,8 @@ Recurrent Neural Networks:
 
 * [Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](http://nlp.stanford.edu/~socherr/EMNLP2013_RNTN.pdf)(NLP)
 
+* [Detecting events and key actors in multi-person videos](http://arxiv.org/pdf/1511.02917v2.pdf)
+
 Self-driving：
 
 * [Car that Knows Before You Do: Anticipating Maneuvers via Learning Temporal Driving Models](http://brain4cars.com/pdfs/iccv2015.pdf)(ICCV2015)
