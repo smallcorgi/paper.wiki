@@ -58,6 +58,10 @@ Recurrent Neural Networks:
 
 * [Detecting events and key actors in multi-person videos](http://arxiv.org/pdf/1511.02917v2.pdf)
 
+* [Social LSTM: Human Trajectory Prediction in Crowded Spaces](http://web.stanford.edu/~alahi/downloads/CVPR16_N_LSTM.pdf) (CVPR2016)
+
+* [Detecting events and key actors in multi-person videos](http://vision.stanford.edu/pdf/ramanathan2016cvpr.pdf) (CVPR2016)
+
 Self-driving：
 
 * [Car that Knows Before You Do: Anticipating Maneuvers via Learning Temporal Driving Models](http://brain4cars.com/pdfs/iccv2015.pdf)(ICCV2015)
