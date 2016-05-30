@@ -56,8 +56,6 @@ Recurrent Neural Networks:
 
 * [Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](http://nlp.stanford.edu/~socherr/EMNLP2013_RNTN.pdf)(NLP)
 
-* [Detecting events and key actors in multi-person videos](http://arxiv.org/pdf/1511.02917v2.pdf)
-
 * [Social LSTM: Human Trajectory Prediction in Crowded Spaces](http://web.stanford.edu/~alahi/downloads/CVPR16_N_LSTM.pdf) (CVPR2016)
 
 * [Detecting events and key actors in multi-person videos](http://vision.stanford.edu/pdf/ramanathan2016cvpr.pdf) (CVPR2016)
