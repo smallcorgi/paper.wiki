@@ -34,6 +34,8 @@ and Joint Object Detection](http://arxiv.org/pdf/1604.00600v1.pdf)(CVPR 2016 spo
 
 * [Training Region-based Object Detectors with Online Hard Example Mining](http://arxiv.org/pdf/1604.03540v1.pdf)(CVPR 2016 oral)
 
+* [R-FCN: Object Detection via Region-based Fully Convolutional Networks](http://arxiv.org/pdf/1605.06409v1.pdf)
+
 Tracking:
 
 * [Learning to Track: Online Multi-Object Tracking by Decision Making](http://arxiv.org/pdf/1511.02680v1.pdf)
