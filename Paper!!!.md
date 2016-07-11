@@ -62,6 +62,8 @@ Recurrent Neural Networks:
 
 * [Detecting events and key actors in multi-person videos](http://vision.stanford.edu/pdf/ramanathan2016cvpr.pdf) (CVPR2016)
 
+* [VideoLSTM Convolves, Attends and Flows for Action Recognition]( http://arxiv.org/pdf/1607.01794v1.pdf)
+
 Self-driving：
 
 * [Car that Knows Before You Do: Anticipating Maneuvers via Learning Temporal Driving Models](http://brain4cars.com/pdfs/iccv2015.pdf)(ICCV2015)
