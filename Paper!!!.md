@@ -62,7 +62,13 @@ Recurrent Neural Networks:
 
 * [Detecting events and key actors in multi-person videos](http://vision.stanford.edu/pdf/ramanathan2016cvpr.pdf) (CVPR2016)
 
+* [Convolutional LSTM Network: A Machine Learning Approach for Precipitation Nowcasting](http://arxiv.org/pdf/1506.04214v2.pdf) (NIPS 2015)
+
+Action Recognition
+
 * [VideoLSTM Convolves, Attends and Flows for Action Recognition]( http://arxiv.org/pdf/1607.01794v1.pdf)
+
+* [Online Action Detection](http://arxiv.org/pdf/1604.06506v1.pdf)(ECCV 2016)
 
 Self-driving：
 
