@@ -24,6 +24,8 @@ Semantic Segmentation:
 
 * [MULTI-SCALE CONTEXT AGGREGATION BY DILATED CONVOLUTIONS](http://arxiv.org/pdf/1511.07122v3.pdf) (ICLR 2016) ([github](https://github.com/fyu/dilation))
 
+* [DeepLab: Semantic Image Segmentation with Deep Convolutional Nets, Atrous Convolution, and Fully Connected CRFs](http://arxiv.org/pdf/1606.00915v1.pdf) ([code](https://bitbucket.org/aquariusjay/deeplab-public-ver2))
+
 Region proposal:
 
 * [AttractioNet](https://arxiv.org/abs/1606.04446) ([code](https://github.com/gidariss/AttractioNet))
