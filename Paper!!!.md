@@ -46,6 +46,8 @@ and Joint Object Detection](http://arxiv.org/pdf/1604.00600v1.pdf)(CVPR 2016 spo
 
 * [R-FCN: Object Detection via Region-based Fully Convolutional Networks](http://arxiv.org/pdf/1605.06409v1.pdf)
 
+* [SSD: Single Shot MultiBox Detector](https://arxiv.org/pdf/1512.02325v2.pdf)
+
 Tracking:
 
 * [Learning to Track: Online Multi-Object Tracking by Decision Making](http://arxiv.org/pdf/1511.02680v1.pdf)
