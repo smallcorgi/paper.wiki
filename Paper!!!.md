@@ -5,9 +5,9 @@ code+paper:
 
 CNN:
 
-* [Wide Residual Networks](http://arxiv.org/abs/1605.07146) [code](https://github.com/szagoruyko/wide-residual-networks)
+* [Wide Residual Networks](http://arxiv.org/abs/1605.07146) ([code](https://github.com/szagoruyko/wide-residual-networks))
 
-* 
+* [Deep Residual Learning for Image Recognition](https://arxiv.org/pdf/1512.03385v1.pdf) ([github](https://github.com/KaimingHe/deep-residual-networks))
 
 
 Semantic Segmentation:
@@ -24,7 +24,7 @@ Semantic Segmentation:
 
 Region proposal:
 
-* [AttractioNet](https://arxiv.org/abs/1606.04446) [code](https://github.com/gidariss/AttractioNet)
+* [AttractioNet](https://arxiv.org/abs/1606.04446) ([code](https://github.com/gidariss/AttractioNet))
 
 Detection:
 
