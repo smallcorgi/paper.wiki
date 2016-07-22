@@ -7,7 +7,7 @@ CNN:
 
 * [Wide Residual Networks](http://arxiv.org/abs/1605.07146) ([code](https://github.com/szagoruyko/wide-residual-networks))
 
-* [Deep Residual Learning for Image Recognition](https://arxiv.org/pdf/1512.03385v1.pdf) ([github](https://github.com/KaimingHe/deep-residual-networks))
+* [Deep Residual Learning for Image Recognition](https://arxiv.org/pdf/1512.03385v1.pdf) ([github](https://github.com/KaimingHe/deep-residual-networks)) (CVPR 2016)
 
 
 Semantic Segmentation:
@@ -46,7 +46,7 @@ and Joint Object Detection](http://arxiv.org/pdf/1604.00600v1.pdf)(CVPR 2016 spo
 
 * [R-FCN: Object Detection via Region-based Fully Convolutional Networks](http://arxiv.org/pdf/1605.06409v1.pdf)
 
-* [SSD: Single Shot MultiBox Detector](https://arxiv.org/pdf/1512.02325v2.pdf)
+* [SSD: Single Shot MultiBox Detector](https://arxiv.org/pdf/1512.02325v2.pdf) (ECCV 2016)
 
 Tracking:
 
