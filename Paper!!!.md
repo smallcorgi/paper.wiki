@@ -16,6 +16,10 @@ Semantic Segmentation:
 
 * [PARSENET: LOOKING WIDER TO SEE BETTER](http://arxiv.org/pdf/1506.04579v2.pdf)(ICLR 2016)
 
+Region proposal:
+
+* [AttractioNet](https://github.com/gidariss/AttractioNet)
+
 Detection:
 
 * [Putting Objects in Perspective](http://dhoiem.cs.illinois.edu/publications/hoiem_cvpr06.pdf)(CVPR2006)
