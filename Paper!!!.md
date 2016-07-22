@@ -3,6 +3,12 @@ code+paper:
 * [Gitxiv](http://gitxiv.com/)
 * [arxiv](http://www.arxiv-sanity.com/)
 
+CNN:
+
+* [Wide Residual Networks](http://arxiv.org/abs/1605.07146) [code](https://github.com/szagoruyko/wide-residual-networks)
+
+* 
+
 
 Semantic Segmentation:
 
@@ -18,7 +24,7 @@ Semantic Segmentation:
 
 Region proposal:
 
-* [AttractioNet](https://github.com/gidariss/AttractioNet)
+* [AttractioNet](https://arxiv.org/abs/1606.04446) [code](https://github.com/gidariss/AttractioNet)
 
 Detection:
 
