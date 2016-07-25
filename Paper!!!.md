@@ -91,3 +91,7 @@ Self-driving：
 * [Car that Knows Before You Do: Anticipating Maneuvers via Learning Temporal Driving Models](http://brain4cars.com/pdfs/iccv2015.pdf)(ICCV2015)
 
 * [Learning image representations tied to ego-motion](http://www.cs.utexas.edu/~grauman/papers/jayaraman-iccv2015.pdf)
+
+Cool
+
+* [Deep3D: Fully Automatic 2D-to-3D Video Conversion with Deep Convolutional Neural Networks](http://arxiv.org/pdf/1604.03650v1.pdf)
