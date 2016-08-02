@@ -95,3 +95,7 @@ Self-driving：
 Cool
 
 * [Deep3D: Fully Automatic 2D-to-3D Video Conversion with Deep Convolutional Neural Networks](http://arxiv.org/pdf/1604.03650v1.pdf)
+
+3D object shape
+
+* [Category-Specific Object Reconstruction from a Single Image](https://people.eecs.berkeley.edu/~akar/categoryShapes/)
