@@ -86,11 +86,17 @@ Action Recognition
 
 * [Online Action Detection](http://arxiv.org/pdf/1604.06506v1.pdf)(ECCV 2016)
 
+* [Temporal Segment Networks: Towards Good Practices for Deep Action Recognition](http://arxiv.org/pdf/1608.00859v1.pdf) (ECCV 2016)
+
 Self-driving：
 
 * [Car that Knows Before You Do: Anticipating Maneuvers via Learning Temporal Driving Models](http://brain4cars.com/pdfs/iccv2015.pdf)(ICCV2015)
 
 * [Learning image representations tied to ego-motion](http://www.cs.utexas.edu/~grauman/papers/jayaraman-iccv2015.pdf)
+
+Attention
+
+* [Top-down Neural Attention by Excitation Backprop](http://cs-people.bu.edu/jmzhang/EB/ExcitationBackprop.pdf)(ECCV 2016 oral)
 
 Cool
 
