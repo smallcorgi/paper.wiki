@@ -62,6 +62,8 @@ Tracking:
 
 Scene:
 
+* [Detecting Vanishing Points using Global Image Context in a Non-Manhattan World](http://arxiv.org/pdf/1608.05684v1.pdf) (CVPR2016)
+
 * [Probabilistic Models for 3D Urban Scene Understanding](http://www.cvlibs.net/projects/intersection/)
 
 3D Localization:
