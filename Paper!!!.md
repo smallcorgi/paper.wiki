@@ -52,6 +52,8 @@ and Joint Object Detection](http://arxiv.org/pdf/1604.00600v1.pdf)(CVPR 2016 spo
 
 * [SSD: Single Shot MultiBox Detector](https://arxiv.org/pdf/1512.02325v2.pdf) (ECCV 2016)
 
+* [Vehicle Detection from 3D Lidar Using Fully Convolutional Network](http://arxiv.org/pdf/1608.07916v1.pdf)
+
 Tracking:
 
 * [Learning to Track: Online Multi-Object Tracking by Decision Making](http://arxiv.org/pdf/1511.02680v1.pdf)
