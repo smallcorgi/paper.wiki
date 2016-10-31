@@ -26,6 +26,10 @@ Semantic Segmentation:
 
 * [DeepLab: Semantic Image Segmentation with Deep Convolutional Nets, Atrous Convolution, and Fully Connected CRFs](http://arxiv.org/pdf/1606.00915v1.pdf) ([code](https://bitbucket.org/aquariusjay/deeplab-public-ver2))
 
+Optical Flow:
+
+* [Fast Optical Flow using Dense Inverse Search](https://arxiv.org/pdf/1603.03590v1.pdf) ([code](https://github.com/tikroeger/OF_DIS))
+
 Region proposal:
 
 * [AttractioNet](https://arxiv.org/abs/1606.04446) ([code](https://github.com/gidariss/AttractioNet))
