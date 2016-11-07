@@ -88,6 +88,12 @@ Recurrent Neural Networks:
 
 * [Convolutional LSTM Network: A Machine Learning Approach for Precipitation Nowcasting](http://arxiv.org/pdf/1506.04214v2.pdf) (NIPS 2015)
 
+* [Phased LSTM: Accelerating Recurrent Network
+Training for Long or Event-based Sequences](https://arxiv.org/pdf/1610.09513v1.pdf) (NIPS 2016)
+
+* [Using Fast Weights to Attend to the Recent Past](https://arxiv.org/pdf/1610.06258v2.pdf) (NIPS 2016)
+
+
 Action Recognition
 
 * [VideoLSTM Convolves, Attends and Flows for Action Recognition]( http://arxiv.org/pdf/1607.01794v1.pdf)
