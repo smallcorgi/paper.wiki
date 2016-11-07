@@ -102,9 +102,21 @@ Self-driving：
 
 * [Learning image representations tied to ego-motion](http://www.cs.utexas.edu/~grauman/papers/jayaraman-iccv2015.pdf)
 
+* [Monocular 3D Object Detection for Autonomous Driving](http://3dimage.ee.tsinghua.edu.cn/files/publications/CVPR16_XiaozhiChen.pdf) (CVPR 2016)
+
+Depth Estimation:
+
+* [Learning Depth from Single Monocular Images
+Using Deep Convolutional Neural Fields](https://arxiv.org/pdf/1502.07411v6.pdf)(CVPR 2015)
+
+* [Unsupervised CNN for Single View Depth
+Estimation: Geometry to the Rescue](https://arxiv.org/pdf/1603.04992v2.pdf)(ECCV 2016)
+
 Attention
 
 * [Top-down Neural Attention by Excitation Backprop](http://cs-people.bu.edu/jmzhang/EB/ExcitationBackprop.pdf)(ECCV 2016 oral)
+
+* [Dual Attention Networks for Multimodal Reasoning and Matching](https://arxiv.org/pdf/1611.00471v1)
 
 Cool
 
