@@ -131,3 +131,7 @@ Cool
 3D object shape
 
 * [Category-Specific Object Reconstruction from a Single Image](https://people.eecs.berkeley.edu/~akar/categoryShapes/)
+
+Video Recognition
+
+* [Deep Feature Flow for Video Recognition](http://papers.ai/1611.07715)
