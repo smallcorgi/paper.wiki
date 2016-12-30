@@ -93,6 +93,9 @@ Training for Long or Event-based Sequences](https://arxiv.org/pdf/1610.09513v1.p
 
 * [Using Fast Weights to Attend to the Recent Past](https://arxiv.org/pdf/1610.06258v2.pdf) (NIPS 2016)
 
+* [Social Scene Understanding: End-to-End Multi-Person Action Localization and Collective Activity
+Recognition] (https://arxiv.org/pdf/1611.09078v1.pdf)(arXiv:1611.09078v1 28 Nov 2016)
+
 
 Action Recognition
 
@@ -109,6 +112,8 @@ Self-driving：
 * [Learning image representations tied to ego-motion](http://www.cs.utexas.edu/~grauman/papers/jayaraman-iccv2015.pdf)
 
 * [Monocular 3D Object Detection for Autonomous Driving](http://3dimage.ee.tsinghua.edu.cn/files/publications/CVPR16_XiaozhiChen.pdf) (CVPR 2016)
+
+* [MultiNet: Real-time Joint Semantic Reasoning for Autonomous Driving](https://arxiv.org/pdf/1612.07695v1.pdf)(arXiv:1612.07695v1 22 Dec 2016)
 
 Depth Estimation:
 
